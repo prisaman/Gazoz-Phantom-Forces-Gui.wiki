@@ -19,4 +19,4 @@ gui script v1.00:
 the first version of the script
 added 6 scripts: 
 
-Grenade TP, Fly, esp, chat spam, silent aim and kill say!* 
+Grenade TP, Fly, esp, chat spam, silent aim and kill say!* ****``****
