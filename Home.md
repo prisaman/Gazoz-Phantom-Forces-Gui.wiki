@@ -1,5 +1,10 @@
 updates on the script:
 
+#gui script v1.12:
+
+fixed Kill Say Script
+
+
 # Gui script v1.11:
 
 obfuscate the file!
